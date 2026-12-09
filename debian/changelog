@@ -1,3 +1,9 @@
+erlang (1:29.2-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- RabbitMQ Team <info@rabbitmq.com>  Wed, 09 Dec 2026 17:08:44 +0000
+
 erlang (1:29.1.3-1) unstable; urgency=medium
 
   * New upstream release.
